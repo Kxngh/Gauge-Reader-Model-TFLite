@@ -113,7 +113,7 @@ Predicted Gauge Value: 67.89
 
 ## Future Enhancements
 
-* Add support for real-time video processing.
+* Make it as accurate as possible, possibly building a robust dataset for it first.
 * Develop a mobile or web app interface for easier testing.
 * Improve performance on non-standard gauge designs.
 ```
